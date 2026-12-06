@@ -2,6 +2,8 @@
 
 在 Android ARM64 设备上安装所需的 APK。可以同时安装多个插件，然后在 tML Pocket 启动器的「设置 → 游戏渲染」选择 SDL3 和对应的渲染模式。MobileGL 和 DXVK 需要支持对应后端的启动器版本。
 
+[插件打包源码](https://github.com/FireworkSky/tML-Pocket-Renderer-Plugins) · [Gradle 模块清单](https://github.com/FireworkSky/tML-Pocket-Renderer-Plugins/blob/main/settings.gradle.kts) · [构建说明](https://github.com/FireworkSky/tML-Pocket-Renderer-Plugins#readme)
+
 | 渲染器 | 渲染路径 | 下载 |
 | --- | --- | --- |
 | GL4ES 1.1.7 | 桌面 OpenGL → OpenGL ES | [ARM64 APK](https://github.com/FireworkSky/tML-Pocket-Renderers/releases/latest/download/tml-gl4es-arm64.apk) |

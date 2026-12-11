@@ -7,7 +7,7 @@
 | 渲染器 | 渲染路径 | 下载 |
 | --- | --- | --- |
 | GL4ES 1.1.7 | 桌面 OpenGL → OpenGL ES | [ARM64 APK](https://github.com/FireworkSky/tML-Pocket-Renderers/releases/latest/download/tml-gl4es-arm64.apk) |
-| DXVK Native 3.2 | D3D11 → Vulkan 1.3 | [ARM64 APK](https://github.com/FireworkSky/tML-Pocket-Renderers/releases/latest/download/tml-dxvk-arm64.apk) |
+| DXVK Native 3.2.1 | D3D11 → Vulkan 1.3 | [ARM64 APK](https://github.com/FireworkSky/tML-Pocket-Renderers/releases/latest/download/tml-dxvk-arm64.apk) |
 | ANGLE 2f91cb5f（Android 9+, Vulkan） | OpenGL ES → ANGLE | [ARM64 APK](https://github.com/FireworkSky/tML-Pocket-Renderers/releases/latest/download/tml-angle-arm64.apk) |
 | MobileGL 26.11-alpha.2 | 桌面 OpenGL → DirectGLES（实验性） | [ARM64 APK](https://github.com/FireworkSky/tML-Pocket-Renderers/releases/latest/download/tml-mobilegl-arm64.apk) |
 | MobileGlues 2.0.1.1 | 桌面 OpenGL → OpenGL ES 3.2 | [ARM64 APK](https://github.com/FireworkSky/tML-Pocket-Renderers/releases/latest/download/tml-mobileglues-arm64.apk) |
